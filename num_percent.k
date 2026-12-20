@@ -1,6 +1,6 @@
 namespace num_percent;
 import std;
-import .internal.core;
+import .internal.num_percent_core;
 
 struct PercentShare {
     amount:     i64 = 0,
@@ -21,7 +21,7 @@ fn percent_of(total: i64, bps: i64, out: i64&) -> i64 {
     if bps < 0 || bps > 10000 {
         return 2;
     }
-    out = core::bps_round_half_up(total, bps);
+    out = num_percent_core::bps_round_half_up(total, bps);
     return 0;
 }
 

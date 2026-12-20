@@ -1,4 +1,4 @@
-namespace core;
+namespace num_percent_core;
 import std;
 
 fn bps_round_half_up(total: i64, bps: i64) -> i64 {
