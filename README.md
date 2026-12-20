@@ -1,6 +1,6 @@
 # k-num-percent
 
-K0178 · 百分比运算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0178 · 百分比运算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 万分比(basis points, 0..10000)精确百分比算术，采用四舍五入(half-up)计算占比值，拒绝负总额或越界比例。
 
@@ -11,7 +11,7 @@ K0178 · 百分比运算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import num_percent;`：
 
 ```sh
-k add kense-labs/k-num-percent --version "^0.1.0"
+k add kense-labs/k-num-percent --version "^0.1.1"
 k lock
 k audit
 ```
