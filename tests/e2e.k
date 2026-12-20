@@ -15,5 +15,10 @@ fn main() {
 
     // 03: 0% yields 0
     assert(num_percent::percent_of(999, 0, out) == 0 && out == 0);
+
+    // 04: negative total diagnostic
+    let rc_neg = num_percent::percent_of(-1, 5000, out);
+    assert(rc_neg == 1 && num_percent::percent_diagnostic(rc_neg) == "negative total or overflow");
+    assert(num_percent::percent_diagnostic(0) == "ok");
     print("E2E OK");
 }

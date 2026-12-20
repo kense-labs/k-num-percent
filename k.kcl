@@ -1,6 +1,6 @@
 package {
     name = "num_percent"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0178 K 百分比运算 (基础库 / 精确数值)"
