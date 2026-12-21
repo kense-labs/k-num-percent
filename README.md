@@ -2,13 +2,13 @@
 
 English | [简体中文](README.zh-CN.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![K >= 0.8.5](https://img.shields.io/badge/K-%3E%3D0.8.5-0f766e.svg)](https://github.com/kense-labs/klang) [![Version](https://img.shields.io/badge/version-v0.1.3-1d4ed8.svg)](CHANGELOG.md) [![E2E Coverage](https://img.shields.io/badge/E2E%20Coverage-100.00%25-16a34a.svg)](tests/e2e.k) [![TLC Verified](https://img.shields.io/badge/TLC%201.7.4-PASS%20x2-16a34a.svg)](verification/README.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![K >= 0.8.5](https://img.shields.io/badge/K-%3E%3D0.8.5-0f766e.svg)](https://github.com/kense-labs/klang) [![Version](https://img.shields.io/badge/version-v0.2.0-1d4ed8.svg)](CHANGELOG.md) [![E2E Coverage](https://img.shields.io/badge/E2E%20Coverage-100.00%25-16a34a.svg)](tests/e2e.k) [![TLC Verified](https://img.shields.io/badge/TLC%201.7.4-PASS%20x2-16a34a.svg)](verification/README.md)
 
 **K0178** · Pure-K **百分比运算** library (`基础库 / 精确数值`) for the [Kense K Language Ecosystem](https://github.com/kense-labs/kense/tree/main/ecosystem).
 
 ## Overview
 
-万分比(basis points, 0..10000)精确百分比算术，采用四舍五入(half-up)计算占比值，拒绝负总额或越界比例。
+万分比(basis points, 0..10000)精确百分比算术，支持占比(`percent_of`)、分摊(`split_share`)、加价/折扣(`apply_markup`/`apply_discount`)、比例转万分比(`ratio_to_bps`)、涨跌幅(`percent_change_bps`)与浮点转换(`bps_to_f64`)。
 
 ## Architecture
 

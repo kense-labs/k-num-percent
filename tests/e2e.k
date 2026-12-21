@@ -20,5 +20,14 @@ fn main() {
     let rc_neg = num_percent::percent_of(-1, 5000, out);
     assert(rc_neg == 1 && num_percent::percent_diagnostic(rc_neg) == "negative total or overflow");
     assert(num_percent::percent_diagnostic(0) == "ok");
+
+    // 05: apply_markup, apply_discount, ratio_to_bps, percent_change_bps, bps_to_f64
+    assert(num_percent::apply_markup(200, 1500, out) == 0 && out == 230);
+    assert(num_percent::apply_discount(200, 1500, out) == 0 && out == 170);
+    assert(num_percent::ratio_to_bps(1, 4, out) == 0 && out == 2500);
+    assert(num_percent::ratio_to_bps(1, 0, out) == 1);
+    assert(num_percent::percent_change_bps(200, 250, out) == 0 && out == 2500);
+    assert(num_percent::percent_change_bps(200, 150, out) == 0 && out == -2500);
+    assert(num_percent::bps_to_f64(2500) == 0.25);
     print("E2E OK");
 }

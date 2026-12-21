@@ -3,8 +3,14 @@
 建议导入名为 `num_percent`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-percent_of(input, options) -> Result
-percent_diagnostic(error) -> Diagnostic
+percent_of(total: i64, bps: i64, out: i64&) -> i64
+split_share(total: i64, bps: i64, out: PercentShare&) -> i64
+apply_markup(total: i64, bps: i64, out: i64&) -> i64
+apply_discount(total: i64, bps: i64, out: i64&) -> i64
+ratio_to_bps(part: i64, total: i64, out_bps: i64&) -> i64
+percent_change_bps(old_val: i64, new_val: i64, out_bps: i64&) -> i64
+bps_to_f64(bps: i64) -> f64
+percent_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |
