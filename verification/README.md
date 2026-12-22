@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `1b82b96e26ca5e3d360dbfcaa91357bcba976219`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `874351bc7d8a68d2b0e840250c81f70147a1829c`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为万分比(basis points, 0..10000)精确百分比算术，采用四舍五入(half-up)计算占比值，拒绝负总额或越界比例。
-- [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 12 个，为假的有 12 个。
+- [独立判据及枚举](model.k) 生成 29 个观察值，期望为真的有 17 个，为假的有 12 个。
 - 输入边界为总额 {0,100,250} 与万分比 {-1,0,2500,5000,10000,10001}，核对 0% 与 100% 边界及互补比例守恒。
-- 契约文件 SHA-256 为 `fb7c7d9bbec7fd0e044cb472c790d5b55a88d5f30491fe54b86d4705134bafba`。
+- 契约文件 SHA-256 为 `590b97bd114aadcd8772c53489340c45964872cfe7fa29816000762105b38285`。
 
 ## 结果
 
 ```text
-states: 47 generated, 24 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=23 Evaluate=23
+states: 57 generated, 29 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=28 Evaluate=28
 VERDICT: PASS
-states: 49 generated, 25 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=24 Evaluate=24
+states: 59 generated, 30 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=29 Evaluate=29
 VERDICT: PASS
 ```
 
